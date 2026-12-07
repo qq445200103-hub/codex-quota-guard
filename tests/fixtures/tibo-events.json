@@ -1,0 +1,15 @@
+{
+  "fixture_note": "Synthetic minimal public-text examples; requested timestamps retained. No account data, credentials, real prompts, or source-code bodies.",
+  "cases": [
+    {"at":"2026-10-07T03:35:00Z","text":"The global reset has been announced.","kind":"regular","url":"https://x.com/thsottiaux/status/1000000000000000001","expected":"GlobalResetAnnounced"},
+    {"at":"2026-10-07T19:19:00Z","text":"We will grant a banked reset tomorrow at 7am UTC.","kind":"banked","url":"https://x.com/thsottiaux/status/1000000000000000002","expected":"Scheduled","scheduled":"2026-10-08T07:00:00Z"},
+    {"at":"2026-10-08T02:00:00Z","text":"Global reset scheduled for 2026-10-08T14:00:00Z.","kind":"regular","url":"https://x.com/thsottiaux/status/1000000000000000003","expected":"Scheduled","scheduled":"2026-10-08T14:00:00Z"},
+    {"at":"2026-10-08T03:00:00Z","text":"Reset all propagated. Enjoy.","kind":"regular","url":"https://x.com/thsottiaux/status/1000000000000000004","expected":"GlobalResetCompleted"},
+    {"at":"2026-10-08T03:10:00Z","text":"Banked reset confirmed landed across all accounts.","kind":"banked","url":"https://x.com/thsottiaux/status/1000000000000000005","expected":"BankedResetAvailable"},
+    {"at":"2026-10-08T03:20:00Z","text":"We are loading a banked reset into all accounts.","kind":"banked","url":"https://x.com/thsottiaux/status/1000000000000000006","expected":"BankedResetAnnounced"},
+    {"at":"2026-10-08T04:00:00Z","text":"Four updates or a reset. Tomorrow more news. Stay tuned.","kind":"unknown","url":"https://x.com/thsottiaux/status/1000000000000000007","expected":"WeakSignal"},
+    {"at":"2026-10-08T04:10:00Z","text":"We improved the editor performance today.","kind":"unknown","url":"https://x.com/thsottiaux/status/1000000000000000008","expected":"None"},
+    {"at":"2026-10-08T04:20:00Z","text":"No reset today.","kind":"unknown","url":"https://x.com/thsottiaux/status/1000000000000000009","expected":"None"},
+    {"at":"2026-10-08T04:30:00Z","text":"Reset all propagated.","kind":"regular","url":"https://example.invalid/post/1","expected":"WeakSignal"}
+  ]
+}
